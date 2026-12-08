@@ -1,0 +1,6 @@
+.venv/
+venv/
+__pycache__/
+.idea/
+salesweekly.csv
+models.joblib

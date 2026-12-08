@@ -1,0 +1,9 @@
+category,chosen_model,test_MAE,baseline_MAE
+M01AB,Linear Regression,5.65,8.2
+M01AE,Baseline (same as this week),7.56,7.56
+N02BA,Linear Regression,4.23,4.72
+N02BE,Random Forest,31.76,36.59
+N05B,Linear Regression,10.6,13.28
+N05C,Linear Regression,2.5,3.54
+R03,Linear Regression,16.69,16.39
+R06,Random Forest,6.69,7.47
