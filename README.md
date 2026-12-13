@@ -61,7 +61,7 @@ Final test on the latest 26 weeks (MAE, lower is better). Full table in `results
 | Category | Chosen model | Test MAE | Baseline MAE |
 |---|---|---|---|
 | M01AB | Linear Regression | 5.65 | 8.20 |
-| M01AE | Baseline | 7.56 | 7.56 |
+| M01AE | Baseline(same as this week)| 7.56 | 7.56 |
 | N02BA | Linear Regression | 4.23 | 4.72 |
 | N02BE | Random Forest | 31.76 | 36.59 |
 | N05B | Linear Regression | 10.60 | 13.28 |
